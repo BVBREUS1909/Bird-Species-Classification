@@ -1,0 +1,14 @@
+data/
+Split_data/
+checkpoints/
+outputs/
+figures/
+__pycache__/
+*.pth
+*.tgz
+.ipynb_checkpoints/
+.DS_Store
+._*
+evaluation_results.txt
+confusion_matrix.png
+predictions_visual.png
